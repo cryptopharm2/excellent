@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { Star, Menu, X, ShieldCheck } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { COMPANY_INFO } from '../data/siteData';
 
 const NAV_LINKS = [
@@ -105,28 +105,8 @@ export default function Navbar() {
           ))}
         </nav>
 
-        {/* Right: 5-star trust rating + Book a Cleaning CTA */}
-        <div className="flex items-center gap-4 sm:gap-5 shrink-0">
-          <div className="hidden md:flex items-center gap-3">
-            <div className="flex flex-col items-end">
-              <div className="flex items-center gap-0.5" aria-label="5 out of 5 stars">
-                {[...Array(5)].map((_, idx) => (
-                  <Star
-                    key={idx}
-                    className="w-3.5 h-3.5 fill-amber-400 text-amber-400"
-                    aria-hidden="true"
-                  />
-                ))}
-              </div>
-              <span className="text-[11px] text-white/85 leading-tight mt-0.5 whitespace-nowrap">
-                Spotless, on time &amp; dependable
-              </span>
-            </div>
-            <div className="hidden sm:flex items-center gap-1.5 text-white/90 text-[12px] font-medium border-l border-white/25 pl-3 whitespace-nowrap">
-              <ShieldCheck className="w-4 h-4 text-[#27B889]" aria-hidden="true" />
-              <span>Vetted Team</span>
-            </div>
-          </div>
+        {/* Right: Book a Cleaning CTA & Mobile Menu Toggle */}
+        <div className="flex items-center gap-3 shrink-0">
 
           <Link
             to="/book"
@@ -151,20 +131,6 @@ export default function Navbar() {
       {/* Responsive Mobile Navigation Drawer */}
       {mobileMenuOpen && (
         <div className="xl:hidden bg-zinc-950/98 border-t border-white/10 px-6 py-5 space-y-4">
-          <div className="flex items-center justify-between pb-3 border-b border-white/10 md:hidden">
-            <div className="flex items-center gap-2">
-              <div className="flex items-center gap-0.5">
-                {[...Array(5)].map((_, idx) => (
-                  <Star
-                    key={idx}
-                    className="w-3.5 h-3.5 fill-amber-400 text-amber-400"
-                    aria-hidden="true"
-                  />
-                ))}
-              </div>
-              <span className="text-xs text-white/85">Trusted Lagos Janitorial Team</span>
-            </div>
-          </div>
 
           <nav aria-label="Mobile navigation" className="flex flex-col space-y-1">
             {NAV_LINKS.map((link) => (

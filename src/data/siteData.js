@@ -1,3 +1,10 @@
+import heroCommercialImg from '../assets/images/hero_commercial_cleaning_ng_1797260384920.jpg';
+import aboutTeamImg from '../assets/images/about_janitorial_team_1797259870519.jpg';
+import residentialHomeImg from '../assets/images/service_residential_home_1797259868502.jpg';
+import corporateOfficeImg from '../assets/images/service_corporate_office_1797259868963.jpg';
+import deepSanitizingImg from '../assets/images/service_deep_sanitizing_ng_1797260383012.jpg';
+import carpetUpholsteryImg from '../assets/images/service_carpet_upholstery_ng_1797260384894.jpg';
+
 export const COMPANY_INFO = {
   name: 'Excellent Janitorial Services',
   shortName: 'Excellent Janitorial',
@@ -26,8 +33,8 @@ export const BOOKING_SERVICE_OPTIONS = [
   'Other Services',
 ];
 
-export const HERO_IMAGE = '/src/assets/images/hero_commercial_cleaning_ng_1797260384920.jpg';
-export const ABOUT_TEAM_IMAGE = '/src/assets/images/about_janitorial_team_1797259870519.jpg';
+export const HERO_IMAGE = heroCommercialImg;
+export const ABOUT_TEAM_IMAGE = aboutTeamImg;
 
 export const SERVICES_LIST = [
   {
@@ -38,7 +45,7 @@ export const SERVICES_LIST = [
     description:
       'Thorough routine and scheduled upkeep for apartments, duplexes, and family homes across Ajah, Lekki, and Victoria Island.',
     highlights: ['Living areas, bedrooms & bathrooms', 'Kitchen degreasing & floor care'],
-    image: '/src/assets/images/service_residential_home_1797259868502.jpg',
+    image: residentialHomeImg,
     imageAlt: 'Spotless modern residential living room and open kitchen cleaned to a high shine',
   },
   {
@@ -49,7 +56,7 @@ export const SERVICES_LIST = [
     description:
       'Consistent daily or weekly janitorial care for workspaces, reception lobbies, boardrooms, and shared washrooms.',
     highlights: ['Workstation & glass sanitizing', 'Flexible after-hours scheduling'],
-    image: '/src/assets/images/service_corporate_office_1797259868963.jpg',
+    image: corporateOfficeImg,
     imageAlt: 'Clean modern corporate boardroom and glass office interior',
   },
   {
@@ -60,7 +67,7 @@ export const SERVICES_LIST = [
     description:
       'Intensive top-to-bottom scrubbing targeting built-up grime, tile grout, vents, cabinetry, and high-touch fixtures.',
     highlights: ['Detailed kitchen & bath descaling', 'Hard-to-reach corners & skirting'],
-    image: '/src/assets/images/service_deep_sanitizing_ng_1797260383012.jpg',
+    image: deepSanitizingImg,
     imageAlt: 'Nigerian cleaning specialist sanitizing a modern marble kitchen countertop',
   },
   {
@@ -71,7 +78,7 @@ export const SERVICES_LIST = [
     description:
       'Dedicated uniformed janitorial teams equipped for plazas, retail showrooms, clinics, schools, and corporate buildings.',
     highlights: ['Commercial vacuums & floor care', 'Supervised quality inspections'],
-    image: '/src/assets/images/hero_commercial_cleaning_ng_1797260384920.jpg',
+    image: heroCommercialImg,
     imageAlt: 'Nigerian janitorial professionals vacuuming and mopping a commercial office floor',
   },
   {
@@ -82,7 +89,7 @@ export const SERVICES_LIST = [
     description:
       'Complete dust extraction, paint splatter removal, window polishing, and floor restoration before handover or move-in.',
     highlights: ['Fine cement & plaster dust removal', 'Move-in ready surface finishing'],
-    image: '/src/assets/images/service_residential_home_1797259868502.jpg',
+    image: residentialHomeImg,
     imageAlt: 'Newly finished spotless modern apartment ready for handover',
     imagePosition: 'object-right',
   },
@@ -94,7 +101,7 @@ export const SERVICES_LIST = [
     description:
       'Deep hot-water extraction and fabric-safe stain treatment for area rugs, fitted carpets, sofas, and office chairs.',
     highlights: ['Stain, odor & allergen lift', 'Fast-drying fabric protection'],
-    image: '/src/assets/images/service_carpet_upholstery_ng_1797260384894.jpg',
+    image: carpetUpholsteryImg,
     imageAlt: 'Nigerian technician cleaning fabric sofa upholstery with commercial extraction equipment',
   },
 ];
