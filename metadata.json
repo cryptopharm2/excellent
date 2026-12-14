@@ -1,0 +1,8 @@
+{
+  "name": "Excellent Janitorial Services",
+  "description": "Premium residential, office, deep, and commercial janitorial cleaning services in Ajah, Lagos State, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

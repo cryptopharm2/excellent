@@ -1,0 +1,78 @@
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-fade-in {
+  animation: heroFadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-fade-in-delay {
+  animation: heroFadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+.hero-overlay-gradient {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.58) 0%,
+    rgba(0, 0, 0, 0.45) 55%,
+    rgba(0, 0, 0, 0.38) 100%
+  );
+}
+
+.booking-input {
+  width: 100%;
+  background-color: #FFFFFF;
+  color: #333333;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  padding: 0.65rem 0.25rem;
+  border: 0;
+  border-bottom: 1px solid #E5E5E5;
+  border-radius: 0;
+  transition: border-color 180ms ease;
+}
+
+.booking-input::placeholder {
+  color: #71717A;
+}
+
+.booking-input:focus {
+  outline: none;
+  border-bottom-color: #27B889;
+}
+
+.booking-textarea {
+  width: 100%;
+  background-color: #FFFFFF;
+  color: #333333;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  padding: 0.65rem 0.25rem;
+  border: 0;
+  border-bottom: 1px solid #E5E5E5;
+  border-radius: 0;
+  resize: vertical;
+  min-height: 82px;
+  transition: border-color 180ms ease;
+}
+
+.booking-textarea::placeholder {
+  color: #71717A;
+}
+
+.booking-textarea:focus {
+  outline: none;
+  border-bottom-color: #27B889;
+}
+
+.reveal-section {
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
